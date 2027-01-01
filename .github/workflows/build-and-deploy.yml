@@ -56,7 +56,7 @@ jobs:
         uses: thecodingmachine/map-optimizer-action@f6c012183d3a3bbebe7f278a9cd07a1c1a330f2a # master
 
       - name: Upload pages artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: build
 
